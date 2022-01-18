@@ -1,6 +1,6 @@
 ## HEY GUYS
 
-1.`First you need to create a github account [`CLICK HERE`](github.com)`
+1.`First you need to create a github account` github.com
 
 2.`change this site to desktop and fork my repository`
 
